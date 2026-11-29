@@ -2,7 +2,7 @@
 Pixel River Financial Bank application for COMP-4001
 
 Name: Jihwan Hwang
-GitHub: 
+GitHub: https://github.com/jihwan47/module_6_part3
 
 # This portfolio is to deploy as part of the Pixel River Financial bank microservice application using CI CD on Kubernetes.
 
